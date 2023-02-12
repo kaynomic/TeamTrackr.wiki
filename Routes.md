@@ -1,10 +1,10 @@
 # Frontend Routes
 - `/` -> HomePage (Splash Page)
+- `/me` -> Current User Page
 - `/login` -> LoginForm
 - `/sign-up` -> SignUpForm
 - `/posts/:postId` -> PostPage
 - `/posts/:postId/comments/:commentId` -> Comment Page
-- `/me` -> Current User Page
 
 # Backend Routes 
 - `/api/users/${userId}/posts` -> User's Posts
