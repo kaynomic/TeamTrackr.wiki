@@ -1,1 +1,1 @@
-https://dbdiagram.io/d/63c87c64296d97641d7a99c5
+<img src="https://res.cloudinary.com/dqqewlghx/image/upload/v1676268358/stuff/db_rllq9w.png">
